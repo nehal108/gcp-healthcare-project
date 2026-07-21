@@ -1,0 +1,8 @@
+# Force LF for data and pipeline files, regardless of OS settings
+*.csv text eol=lf
+*.sql text eol=lf
+*.py  text eol=lf
+*.json text eol=lf
+
+# Let git decide for everything else
+* text=auto
